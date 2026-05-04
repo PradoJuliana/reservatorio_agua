@@ -1,0 +1,35 @@
+import colorama
+from colorama import Fore, Style
+
+colorama.init()
+
+print("\n-- Controle de Nível do Reservatório --")
+print("Atualmente a capacidade total é de 3000 litros")
+
+nivel = float(input("\nDigite a quantidade atual de água (em litros): "))
+
+if nivel <= 600:
+    print(Fore.RED + "\nNível 1 - Muito baixo")
+    print("Ação: Reabastecimento imediato necessário.")
+
+elif nivel <= 1200:
+    print(Fore.YELLOW + "\nNível 2 - Baixo")
+    print("Ação: Ficar atento ao consumo.")
+
+elif nivel <= 1800:
+    print(Fore.GREEN + "\nNível 3 - Ideal")
+    print("Ação: Nenhuma, situação estável.")
+
+elif nivel <= 2400:
+    print(Fore.CYAN + "\nNível 4 - Alto")
+    print("Ação: Verificar entrada de água.")
+
+elif nivel <= 3000:
+    print(Fore.BLUE + "\nNível 5 - Muito alto")
+    print("Ação: Possível risco de transbordamento.")
+
+else:
+    print(Fore.MAGENTA + "\nValor fora do limite do reservatório., tente novamente.")
+
+print(Style.RESET_ALL)
+print("\nObrigado por usar o sistema de monitoramento.\n")
